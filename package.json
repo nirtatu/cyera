@@ -1,0 +1,27 @@
+{
+  "name": "cyera",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "mock-api": "npx json-server mock-api/db.json --port 3001",
+    "mock-api:watch": "npx json-server mock-api/db.json --port 3001 --watch",
+    "test:api": "playwright test tests/api --reporter=line --workers=1",
+    "test:ui": "playwright test tests/ui --reporter=line",
+    "test:all": "npm run test:api && npm run test:ui"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@playwright/test": "^1.55.1",
+    "@types/axios": "^0.9.36",
+    "@types/node": "^24.5.2",
+    "@typescript-eslint/eslint-plugin": "^8.44.1",
+    "@typescript-eslint/parser": "^8.44.1",
+    "axios": "^1.12.2",
+    "eslint": "^9.36.0",
+    "json-server": "^1.0.0-beta.3",
+    "typescript": "^5.5.3"
+  },
+  "private": true
+}

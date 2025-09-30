@@ -1,0 +1,10 @@
+{
+  "/api/products": "/products",
+  "/api/products/:id": "/products/:id",
+  "/api/cart": "/cart",
+  "/api/cart/:id": "/cart/:id",
+  "/api/categories": "/categories",
+  "/api/categories/:id": "/categories/:id",
+  "/api/users": "/users",
+  "/api/users/:id": "/users/:id"
+}
